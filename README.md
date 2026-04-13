@@ -10,9 +10,9 @@
 
 **Upload a bank statement. Get instant AI-powered financial intelligence.**
 
-[Live Demo](#demo) · [Deploy on Vercel](#deploy-on-vercel) · [Report Bug](https://github.com/SaiSugeet/OptiSMB/issues)
+🌐 **Live at [opti-smb.vercel.app](https://opti-smb.vercel.app)**
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/SaiSugeet/OptiSMB&env=OPENROUTER_API_KEY,OPENROUTER_MODEL&envDescription=OpenRouter%20API%20key%20and%20model%20ID&envLink=https://openrouter.ai)
+[Try the Demo](https://opti-smb.vercel.app) · [Report Bug](https://github.com/SaiSugeet/OptiSMB/issues)
 
 </div>
 
@@ -37,19 +37,18 @@ Upload a PDF or try one of the three built-in demo datasets. Within seconds the 
 | 🏆 **Health Score** | 0–100 financial health score based on spending concentration and diversity |
 | 🔍 **Anomaly Detection** | Flags transactions > 2× average and exact duplicate payments |
 | 💡 **AI Insights** | 3–5 bullet insights, savings suggestions, and risk alerts grounded in your data |
-| 💬 **Chat Assistant** | Natural-language chat powered by DeepSeek — answers questions about your finances |
+| 💬 **Chat Assistant** | Natural-language chat powered by AI — answers questions about your finances |
 
 ---
 
 ## Demo
 
-> No sign-up required. Uses built-in synthetic Indian business transaction data.
+> No sign-up required. Try it live at **[opti-smb.vercel.app](https://opti-smb.vercel.app)**
 
-1. Open the app
-2. Click **"Sample 1 — Retail Business (Mumbai)"**
-3. Wait ~20 seconds for AI analysis
-4. Explore the dashboard — charts, health score, anomaly alerts, insights
-5. Ask the chat: *"How can I reduce my food spending?"*
+1. Open the app and click **"Sample 1 — Retail Business (Mumbai)"**
+2. Wait ~20 seconds for AI analysis to complete
+3. Explore the dashboard — charts, health score, anomaly alerts, insights
+4. Ask the chat: *"How can I reduce my food spending?"*
 
 ---
 
@@ -210,27 +209,6 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ---
 
-## Deploy on Vercel
-
-The fastest way to deploy is via the button below — it clones the repo to your Vercel account and prompts you for the two required environment variables.
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/SaiSugeet/OptiSMB&env=OPENROUTER_API_KEY,OPENROUTER_MODEL&envDescription=OpenRouter%20API%20key%20and%20model%20ID&envLink=https://openrouter.ai)
-
-### Manual deployment
-
-1. Push this repo to GitHub
-2. Import the project at [vercel.com/new](https://vercel.com/new)
-3. Add the following environment variables in Vercel project settings:
-
-| Variable | Value |
-|---|---|
-| `OPENROUTER_API_KEY` | Your key from openrouter.ai |
-| `OPENROUTER_MODEL` | `deepseek/deepseek-chat` |
-
-4. Deploy — the demo mode works out of the box for all visitors, no API key needed on their end.
-
----
-
 ## Environment Variables
 
 Create a `.env.local` file in the project root:
@@ -239,6 +217,8 @@ Create a `.env.local` file in the project root:
 OPENROUTER_API_KEY=your_openrouter_key_here
 OPENROUTER_MODEL=deepseek/deepseek-chat
 ```
+
+Get your API key at [openrouter.ai](https://openrouter.ai) — free tier is sufficient for personal use.
 
 ---
 
